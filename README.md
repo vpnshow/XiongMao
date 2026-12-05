@@ -2,7 +2,7 @@
 
 <a id="xiongmao-vpn-review"></a>
 
-# 熊猫云(XiongMao)VPN官网注册地址｜专属优惠码｜价格与套餐详解
+# 熊猫云机场（XiongMao）VPN评测：官网入口、月付套餐与 365 天流量包
 
 ![熊猫云(XiongMao)](https://i.eoht.net/airport/xiongmao_logo.webp)
 
@@ -44,7 +44,7 @@
 - **套餐范围**：周期套餐提供 300GB、500GB、600GB 和 1200GB 的月度流量档位；一次性流量包为 500GB 或 6000GB 总额度，均有 365 天有效期。
 - **计费与设备**：统一 1 倍率。300GB、500GB 和 600GB 周期套餐支持同时在线 3 台设备；500GB 一次性流量包支持 5 台，6000GB 一次性流量包支持 3 台。
 - **客服与售后**：套餐页列有客服与工单渠道，标注 24 小时响应。
-- **通用订阅**：可导入兼容的第三方客户端，具体订阅格式以机场提供的链接为准。
+- **通用订阅**：拿到机场提供的订阅地址后，按其格式选择客户端，参见[各平台的下载与导入教程](https://eoht.net/serve/antiwall/summary)。
 
 <a id="cailu-vpn-plans"></a>
 
@@ -56,7 +56,7 @@
 > **专属优惠与计费说明**
 >
 > - **专属 8 折优惠码**：`eoht`
-> - **使用方法**：选择套餐后，在结算时输入优惠码并确认折扣生效。下表保留套餐标价，未预先叠加优惠；适用套餐与最终实付金额以结算页为准。
+> - **使用方法**：下表列出用码前的标价。购买符合条件的年付套餐，结算时输入 `eoht`，按表列年付价再打 8 折。
 > - **周期价格**：价格均为对应付款周期的总额，周期套餐流量为每月额度，每月重置。年付折合月价用于比较，购买时需一次支付全年费用。
 > - **1 倍率**：使用约 1GB 流量扣减约 1GB 套餐额度。
 > - **一次性流量**：500GB 和 6000GB 流量包均为 365 天有效期内的总额度，不按月重置。
@@ -110,7 +110,7 @@
 
 套餐页写明**不支持退款**，并注明发现恶意公开订阅会立即封禁。使用中遇到问题可通过客服或工单反馈，页面标注 24 小时响应；不要公开发布自己的订阅链接。
 
-想继续比较预算和线路，可阅读[线路选择指南](https://eoht.net/serve/routes/selection)，或返回[机场推荐与套餐对比](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)。使用场景可参考[流媒体观影指南](https://eoht.net/streaming/summary)和[AI 工具使用指南](https://eoht.net/ai/summary)，客户端安装可参考[科学上网客户端教程汇总](https://eoht.net/serve/antiwall/summary)。
+想继续比较预算和线路，可阅读[线路选择指南](https://eoht.net/serve/routes/selection)，或返回[机场推荐与套餐对比](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)。使用场景可参考[流媒体观影指南](https://eoht.net/streaming/summary)和[AI 工具使用指南](https://eoht.net/ai/summary)。
 
 [立即购买熊猫云套餐](https://eoht.net/serve/airport/xiongmao)
 
