@@ -14,8 +14,8 @@
 > <a href="https://eoht.net/serve/airport/xiongmao" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠码](https://eoht.net/serve/airport/xiongmao#xiongmao-vpn-plans) · [查看流量规则](https://eoht.net/serve/airport/xiongmao#xiongmao-usage-rules) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：300GB/月套餐月付 ¥6、年付 ¥72；年付需一次支付全年费用。
+> - **专属 8 折码**：`eoht`。
 > - **使用方式**：1 倍率，支持通用订阅；周期流量每月重置，500GB/6000GB 一次性包均为 365 天有效，用完或到期即止。
-> - **专属优惠**：适用套餐可用 `eoht` 享 8 折。
 >
 
 熊猫云(XiongMao) 主打**三网优化线路**，面向日常海外网站访问、流媒体观影和 AI 工具使用，支持通用订阅。月付从 **¥6、300GB/月**起，最低年付 **¥72**，折合 **¥6/月**；另有 **500GB/月**的季付特惠，以及 **500GB、6000GB** 两档 365 天一次性流量包。新套餐统一按 **1 倍率**计费。
